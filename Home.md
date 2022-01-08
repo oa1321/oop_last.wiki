@@ -23,3 +23,4 @@ in the game screen you can find the time left and more data on hte game but the 
 if you feel like you want to try new new things you can edit the algoritem in the AlgoStuff class in the next next_node2 just change it and play with it! 
 
 
+link to my video! https://youtu.be/VuC0dlg5j_c
