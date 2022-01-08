@@ -16,3 +16,8 @@ the game screen!
 
 you just need to watch and enjoy , remember! you can stop any time by pressing on the red circle in the top left corner
 in the game screen you can find the time left and more data on hte game but the importent part is you can watcgh the algortihem in work.
+
+
+if you feel like you want to try new new things you can edit the algoritem in the AlgoStuff class in the next next_node2 just change it and play with it! 
+
+
