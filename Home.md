@@ -14,6 +14,8 @@ the dr oak acreen will show after you run the main it acts like a gate to the ga
 
 the game screen! 
 
+the pokemons with yellow stuff under them are with minus type and ones with light blue are plus type 
+
 you just need to watch and enjoy , remember! you can stop any time by pressing on the red circle in the top left corner
 in the game screen you can find the time left and more data on hte game but the importent part is you can watcgh the algortihem in work.
 
