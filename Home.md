@@ -6,4 +6,13 @@ first the gui ,
 we draw the the graph evryting all the time in the while we are on the loop 
 we used photos from the google images for the agents , pokemons , nodes , and opening screen 
 
+![plot](https://github.com/oa1321/oop_last/blob/2c767d6a66543f99d31d058cd333abf31e03f57f/gui1.png)
 
+the dr oak acreen will show after you run the main it acts like a gate to the game and when you want to start the game press the ENTER key on your ketboard 
+
+![plot](https://github.com/oa1321/oop_last/blob/2c767d6a66543f99d31d058cd333abf31e03f57f/gui2.png)
+
+the game screen! 
+
+you just need to watch and enjoy , remember! you can stop any time by pressing on the red circle in the top left corner
+in the game screen you can find the time left and more data on hte game but the importent part is you can watcgh the algortihem in work.
